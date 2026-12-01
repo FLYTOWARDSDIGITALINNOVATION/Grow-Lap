@@ -157,8 +157,8 @@ const AboutPage = () => {
               <div className="about-hero-glow"></div>
               <div className="about-hero-img-frame">
                 <img 
-                  src="/about-hero-funnel.png" 
-                  alt="Grow Lap Digital Marketing & Growth Funnel" 
+                  src="/about-hero-team.jpg" 
+                  alt="Grow Lap Creative Team" 
                   className="about-hero-visual-img"
                 />
               </div>
@@ -181,11 +181,9 @@ const AboutPage = () => {
                 <span className="text-accent">Creativity, and Growth</span>
               </h2>
 
-              <div className="about-quote-box">
-                <p>
-                  "We don't just execute campaigns; we architect digital growth."
-                </p>
-              </div>
+              <p className="about-who-p">
+                We don't just execute campaigns; we architect digital growth.
+              </p>
 
               <p className="about-who-p">
                 Grow Lap is a digital marketing company that helps businesses connect with the right people and build a strong online presence.
@@ -201,11 +199,7 @@ const AboutPage = () => {
             {/* Visual Images Side (Right) */}
             <div className="about-who-visuals">
               <div className="about-who-img-container">
-                <img src="/about-creative-team-4.jpg" alt="Grow Lap Team Collaboration" className="about-who-img-main" />
-                <div className="about-who-sub-images">
-                  <img src="/bg-team.webp" alt="Creative Production" className="about-who-img-sub" />
-                  <img src="/bg-projects.webp" alt="Client Success" className="about-who-img-sub" />
-                </div>
+                <img src="/about-who-we-are-main.webp?v=2" alt="Who Are We - Grow Lap" className="about-who-img-main" />
               </div>
             </div>
           </div>
@@ -250,7 +244,7 @@ const AboutPage = () => {
                   <div className="has-spoke-icon"><FaSearch /></div>
                 </div>
                 <div className="has-spoke-content">
-                  <h4>Search & Paid Ads</h4>
+                  <h3>Search & Paid Ads</h3>
                   <p>Search Engine Optimization (SEO), Google Ads & PPC, Meta Ads (Facebook & Instagram).</p>
                 </div>
                 <div className="has-connection has-conn-left-1"></div>
@@ -262,7 +256,7 @@ const AboutPage = () => {
                   <div className="has-spoke-icon"><FaHashtag /></div>
                 </div>
                 <div className="has-spoke-content">
-                  <h4>Social & Marketing</h4>
+                  <h3>Social & Marketing</h3>
                   <p>Social Media Marketing (SMM), Content Marketing, Email Marketing, and WhatsApp Marketing.</p>
                 </div>
                 <div className="has-connection has-conn-left-2"></div>
@@ -274,7 +268,7 @@ const AboutPage = () => {
                   <div className="has-spoke-icon"><FaLaptopCode /></div>
                 </div>
                 <div className="has-spoke-content">
-                  <h4>Web & Brand Identity</h4>
+                  <h3>Web & Brand Identity</h3>
                   <p>Website Design & Development, Branding & Graphic Design, and Logo Design.</p>
                 </div>
                 <div className="has-connection has-conn-left-3"></div>
@@ -304,7 +298,7 @@ const AboutPage = () => {
                   <div className="has-spoke-icon"><FaVideo /></div>
                 </div>
                 <div className="has-spoke-content">
-                  <h4>Video & Animation</h4>
+                  <h3>Video & Animation</h3>
                   <p>Professional Video Editing, Reels Editing & Content Creation, Animation & Motion Graphics.</p>
                 </div>
               </div>
@@ -316,7 +310,7 @@ const AboutPage = () => {
                   <div className="has-spoke-icon"><FaCamera /></div>
                 </div>
                 <div className="has-spoke-content">
-                  <h4>Photography & Shoots</h4>
+                  <h3>Photography & Shoots</h3>
                   <p>Product Photography & Videography, DSLR Camera Shoots, Drone Photography & Videography.</p>
                 </div>
               </div>
@@ -328,7 +322,7 @@ const AboutPage = () => {
                   <div className="has-spoke-icon"><FaMicrophone /></div>
                 </div>
                 <div className="has-spoke-content">
-                  <h4>Creative Services</h4>
+                  <h3>Creative Services</h3>
                   <p>Podcast Production, Personal Branding, and Poster & Flex Banner Design.</p>
                 </div>
               </div>

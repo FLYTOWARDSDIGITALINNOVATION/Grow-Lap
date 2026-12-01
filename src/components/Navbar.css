@@ -64,6 +64,10 @@
   display: none;
 }
 
+.mobile-contact-item {
+  display: none;
+}
+
 .nav-links li {
   position: relative;
 }
@@ -429,6 +433,10 @@
   .nav-links li {
     margin: 5px 0;
     width: 100%;
+  }
+
+  .mobile-contact-item {
+    display: block;
   }
 
   .nav-links a {

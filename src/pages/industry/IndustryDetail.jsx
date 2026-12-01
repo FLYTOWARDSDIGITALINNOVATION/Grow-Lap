@@ -1,10 +1,12 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { industryData } from '../../data/industryData';
 import { 
   FaArrowLeft, 
   FaCheckCircle, 
   FaArrowRight, 
+  FaChevronLeft,
+  FaChevronRight,
   FaPaperPlane, 
   FaPhoneAlt,
   FaSearch,
@@ -26,7 +28,6 @@ import {
   FaLayerGroup,
   FaBullseye,
   FaChartLine,
-  FaRocket,
   FaPlus,
   FaMinus
 } from 'react-icons/fa';
@@ -42,7 +43,7 @@ import realEstateBanner from '../../assets/images/real-estate-banner.png';
 import realEstateCtaBuilding from '../../assets/images/real-estate-cta-building-isolated.webp';
 import realEstateStrategy1 from '../../assets/images/real-estate-strategy-1.webp';
 import realEstateImg from '../../assets/images/real-estate.webp';
-import realEstateBlueprintLand from '../../assets/images/real-estate-blueprint-land.jpg';
+import realEstateBlueprintLand from '../../assets/images/real-estate-blueprint-land.webp';
 import villasImg from '../../assets/images/villas.webp';
 
 const cardBgImages = [card1, card2, card3, card4];
@@ -89,11 +90,60 @@ const IndustryDetail = () => {
   const actualSlug = showroomType ? `showrooms-${showroomType}` : industrySlug;
   const industry = industryData[actualSlug];
   const [activeFaq, setActiveFaq] = useState(0);
+  const strategies = industry?.section4?.strategies || [];
+  const totalStrategies = strategies.length;
+  const repeatedStrategies = totalStrategies > 1
+    ? [...strategies, ...strategies, ...strategies]
+    : strategies;
+  const [activeStrategy, setActiveStrategy] = useState(totalStrategies > 1 ? totalStrategies : 0);
+  const [isCarouselPaused, setIsCarouselPaused] = useState(false);
+  const strategyTrackRef = useRef(null);
+  const scrollNormalizeTimerRef = useRef(null);
 
-  // Scroll to top when mounted or slug changes
+  const centerTrackOnIndex = (index, smooth = false) => {
+    const track = strategyTrackRef.current;
+    if (!track || !track.children[index]) return;
+    const card = track.children[index];
+    const targetLeft = card.offsetLeft - (track.clientWidth - card.clientWidth) / 2;
+    track.scrollTo({
+      left: Math.max(0, targetLeft),
+      behavior: smooth ? 'smooth' : 'auto'
+    });
+  };
+
+  // Scroll to top when mounted or slug changes, and center infinite carousel on middle copy
   useEffect(() => {
     window.scrollTo(0, 0);
-  }, [industrySlug, showroomType]);
+    const startIndex = totalStrategies > 1 ? totalStrategies : 0;
+    setActiveStrategy(startIndex);
+    const raf = window.requestAnimationFrame(() => {
+      centerTrackOnIndex(startIndex, false);
+    });
+    return () => {
+      window.cancelAnimationFrame(raf);
+      if (scrollNormalizeTimerRef.current) {
+        clearTimeout(scrollNormalizeTimerRef.current);
+      }
+    };
+  }, [industrySlug, showroomType, totalStrategies]);
+
+  // Auto-scroll strategy carousel
+  useEffect(() => {
+    if (totalStrategies <= 1 || isCarouselPaused) return undefined;
+    const interval = setInterval(() => {
+      setActiveStrategy((prev) => {
+        const nextIdx = prev + 1 < totalStrategies * 3 ? prev + 1 : totalStrategies;
+        centerTrackOnIndex(nextIdx, true);
+        return nextIdx;
+      });
+    }, 4000);
+    return () => clearInterval(interval);
+  }, [totalStrategies, isCarouselPaused]);
+
+  const scrollToStrategy = (index) => {
+    setActiveStrategy(index);
+    centerTrackOnIndex(index, true);
+  };
 
   const renderStrategyBullet = (text) => {
     if (typeof text !== 'string') return text;
@@ -211,24 +261,14 @@ const IndustryDetail = () => {
           </div>
           
           <div className="sd-hero-form-wrapper" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-            <div style={{
-              position: 'relative',
-              width: '100%',
-              maxWidth: '560px',
-              borderRadius: '16px',
-              overflow: 'hidden',
-              boxShadow: '0 20px 45px rgba(0, 0, 0, 0.7), 0 0 35px rgba(255, 94, 0, 0.15)',
-              border: '1px solid rgba(255, 94, 0, 0.25)',
-              background: 'linear-gradient(145deg, #12151b, #0b0d11)'
-            }}>
+            <div className="sd-hero-image-card">
               <img 
                 src={industry.image} 
                 alt={industry.title} 
+                className="sd-hero-img"
                 style={{
-                  width: '100%',
-                  height: 'auto',
-                  display: 'block',
-                  objectFit: 'cover'
+                  maxHeight: actualSlug === 'real-estate' ? '420px' : undefined,
+                  objectPosition: actualSlug === 'real-estate' ? 'center 62%' : 'center'
                 }}
               />
             </div>
@@ -455,18 +495,17 @@ const IndustryDetail = () => {
         </div>
       </section>
 
-      {/* Section 4: Key Digital Marketing Strategies - Clean Editorial Showcase Cards */}
+      {/* Section 4: Key Digital Marketing Strategies - Horizontal Image Card Carousel */}
       {industry.section4 && (
         <section className="industry-strategies-section">
           <div className="container">
-            {/* Header */}
-            <div className="sd-section-header" style={{ maxWidth: '850px', margin: '0 auto 3rem auto', textAlign: 'center' }}>
+            <div className="sd-section-header" style={{ maxWidth: '820px', margin: '0 auto 2.8rem auto', textAlign: 'center' }}>
               {industry.section4.kicker && (
                 <p className="section-subtitle text-accent" style={{ letterSpacing: '2px', fontWeight: 700, marginBottom: '0.8rem', fontSize: '0.85rem' }}>
                   {industry.section4.kicker}
                 </p>
               )}
-              <h2 style={{ fontSize: 'clamp(2rem, 3.5vw, 2.8rem)', color: '#fff', marginBottom: '1.2rem', fontWeight: '800' }}>
+              <h2 style={{ fontSize: 'clamp(2rem, 3.5vw, 2.8rem)', color: '#fff', marginBottom: '1rem', fontWeight: '800' }}>
                 {industry.section4.title.includes('Real Estate') ? (
                   <>
                     Key Digital Marketing Strategies for <span style={{ color: 'var(--accent-orange)' }}>Real Estate</span>
@@ -481,76 +520,138 @@ const IndustryDetail = () => {
                 </p>
               ))}
             </div>
+          </div>
 
-            {/* Clean 2-Column Editorial Cards Stack */}
-            <div className="strategy-showcase-list">
-              {(industry.section4.strategies || []).map((strat, idx) => {
-                const numLabel = strat.num ? strat.num.replace('.', '') : `0${idx + 1}`;
-                return (
-                  <article key={idx} className="strategy-showcase-card">
-                    <div className="strategy-showcase-header">
-                      <div className="strategy-showcase-heading-group">
-                        <span className="strategy-showcase-num">{numLabel}</span>
-                        <h3 className="strategy-showcase-title">{strat.title}</h3>
-                      </div>
-                      <span className="strategy-showcase-pill">STRATEGY {numLabel}</span>
-                    </div>
+          <div
+            className="strategy-carousel-shell"
+            onMouseEnter={() => setIsCarouselPaused(true)}
+            onMouseLeave={() => setIsCarouselPaused(false)}
+            onTouchStart={() => setIsCarouselPaused(true)}
+            onTouchEnd={() => setIsCarouselPaused(false)}
+          >
+            <button
+              type="button"
+              className="strategy-carousel-nav strategy-carousel-prev"
+              aria-label="Previous strategy"
+              onClick={() => {
+                if (totalStrategies <= 1) return;
+                if (activeStrategy <= 0) {
+                  const baseIdx = totalStrategies;
+                  centerTrackOnIndex(baseIdx, false);
+                  window.requestAnimationFrame(() => scrollToStrategy(baseIdx - 1));
+                } else {
+                  scrollToStrategy(activeStrategy - 1);
+                }
+              }}
+            >
+              <FaChevronLeft />
+            </button>
 
-                    <div className="strategy-showcase-body">
-                      <div className="strategy-showcase-narrative">
-                        {strat.intro && (
-                          <p className="strategy-tab-intro">{strat.intro}</p>
-                        )}
+            <div
+              ref={strategyTrackRef}
+              className="strategy-carousel-track"
+              onScroll={(e) => {
+                const track = e.currentTarget;
+                const center = track.scrollLeft + track.clientWidth / 2;
+                let closest = 0;
+                let minDist = Infinity;
+                Array.from(track.children).forEach((child, idx) => {
+                  const childCenter = child.offsetLeft + child.clientWidth / 2;
+                  const dist = Math.abs(center - childCenter);
+                  if (dist < minDist) {
+                    minDist = dist;
+                    closest = idx;
+                  }
+                });
+                if (closest !== activeStrategy) setActiveStrategy(closest);
 
-                        {strat.example && (
-                          <p className="strategy-tab-intro">{strat.example}</p>
-                        )}
+                if (totalStrategies > 1) {
+                  if (scrollNormalizeTimerRef.current) {
+                    clearTimeout(scrollNormalizeTimerRef.current);
+                  }
+                  scrollNormalizeTimerRef.current = setTimeout(() => {
+                    if (closest < totalStrategies || closest >= totalStrategies * 2) {
+                      const normalizedIdx = totalStrategies + (closest % totalStrategies);
+                      centerTrackOnIndex(normalizedIdx, false);
+                      setActiveStrategy(normalizedIdx);
+                    }
+                  }, 160);
+                }
+              }}
+            >
+              {repeatedStrategies.map((strat, idx) => (
+                <article
+                  key={idx}
+                  className={`strategy-carousel-card ${activeStrategy === idx ? 'is-active' : ''}`}
+                  onClick={() => scrollToStrategy(idx)}
+                >
+                  <img
+                    src={strat.image}
+                    alt={strat.title}
+                    className="strategy-carousel-bg"
+                    loading="eager"
+                  />
+                  <div className="strategy-carousel-overlay"></div>
 
-                        {strat.closingNote && (
-                          <p className="strategy-tab-closing-note">{strat.closingNote}</p>
-                        )}
-                      </div>
-
-                      {((strat.bullets && strat.bullets.length > 0) || strat.listTitle) && (
-                        <div className="strategy-showcase-points">
-                          {strat.listTitle && (
-                            <h4 className="strategy-tab-list-title">{strat.listTitle}</h4>
-                          )}
-                          {strat.bullets && strat.bullets.length > 0 && (
-                            <ul className="strategy-tab-bullets">
-                              {strat.bullets.map((b, bIdx) => (
-                                <li key={bIdx}>{renderStrategyBullet(b)}</li>
-                              ))}
-                            </ul>
-                          )}
-                        </div>
-                      )}
-                    </div>
-                  </article>
-                );
-              })}
+                  <div className="strategy-carousel-content">
+                    <h3 className="strategy-carousel-title">{strat.title}</h3>
+                    {strat.intro && (
+                      <p className="strategy-carousel-intro">{strat.intro}</p>
+                    )}
+                    {strat.bullets && strat.bullets.length > 0 && (
+                      <ul className="strategy-carousel-bullets">
+                        {strat.bullets.map((b, bIdx) => (
+                          <li key={bIdx}>{renderStrategyBullet(b)}</li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                </article>
+              ))}
             </div>
 
-            {/* Section 4 Bottom CTA */}
-            {industry.section4.cta && (
-              <div style={{ textAlign: 'center', marginTop: '3.5rem' }}>
-                <Link 
-                  to="/contact" 
-                  className="btn-primary sd-btn" 
-                  style={{ 
-                    padding: '14px 34px', 
-                    fontSize: '1.05rem', 
-                    display: 'inline-flex', 
-                    alignItems: 'center', 
-                    gap: '10px',
-                    boxShadow: '0 10px 30px rgba(255, 94, 0, 0.35)'
-                  }}
-                >
-                  <FaPaperPlane /> {industry.section4.cta}
-                </Link>
-              </div>
-            )}
+            <button
+              type="button"
+              className="strategy-carousel-nav strategy-carousel-next"
+              aria-label="Next strategy"
+              onClick={() => {
+                if (totalStrategies <= 1) return;
+                if (activeStrategy >= totalStrategies * 3 - 1) {
+                  const baseIdx = totalStrategies * 2 - 1;
+                  centerTrackOnIndex(baseIdx, false);
+                  window.requestAnimationFrame(() => scrollToStrategy(baseIdx + 1));
+                } else {
+                  scrollToStrategy(activeStrategy + 1);
+                }
+              }}
+            >
+              <FaChevronRight />
+            </button>
           </div>
+
+          {/* Section 4 Bottom CTA */}
+          {industry.section4.cta && (
+            <div className="container">
+              <div className="strategy-section-cta">
+                {industry.section4.cta && (
+                  <Link
+                    to="/contact"
+                    className="btn-primary sd-btn"
+                    style={{
+                      padding: '14px 34px',
+                      fontSize: '1.05rem',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '10px',
+                      boxShadow: '0 10px 30px rgba(255, 94, 0, 0.35)'
+                    }}
+                  >
+                    <FaPaperPlane /> {industry.section4.cta}
+                  </Link>
+                )}
+              </div>
+            </div>
+          )}
         </section>
       )}
 
@@ -650,7 +751,7 @@ const IndustryDetail = () => {
                 </div>
               </div>
 
-              {/* Right Column: Sticky Visual + Action Card */}
+              {/* Right Column: Sticky Visual */}
               <div className="industry-guide-right">
                 <div className="industry-guide-sticky">
                   <div className="industry-guide-visual-card">
@@ -660,28 +761,6 @@ const IndustryDetail = () => {
                       className="industry-guide-visual-img"
                     />
                   </div>
-
-                  {industry.section6.sidebarCard && (
-                    <div className="industry-guide-cta-card">
-                      <div className="guide-cta-top">
-                        <span className="guide-cta-badge">
-                          <FaRocket /> {industry.section6.sidebarCard.badge || 'PROPERTY GROWTH ENGINE'}
-                        </span>
-                      </div>
-                      <h3 className="guide-cta-title">
-                        {industry.section6.sidebarCard.title || 'Ready to Put This Guide into Action?'}
-                      </h3>
-                      <p className="guide-cta-desc">
-                        {industry.section6.sidebarCard.desc || 'Our real estate marketing experts manage everything for you — from property shoots and SEO to Meta & Google Ads campaigns.'}
-                      </p>
-                      <Link
-                        to={industry.section6.sidebarCard.ctaLink || '/contact'}
-                        className="btn-primary sd-btn guide-cta-btn"
-                      >
-                        <FaPaperPlane /> {industry.section6.sidebarCard.ctaText || 'Get Started with Grow Lap'}
-                      </Link>
-                    </div>
-                  )}
                 </div>
               </div>
             </div>

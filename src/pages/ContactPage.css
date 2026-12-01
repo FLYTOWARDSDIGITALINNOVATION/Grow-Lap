@@ -201,7 +201,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
   margin-bottom: 0.2rem;
 }
 
@@ -212,6 +213,8 @@
   padding: 3px 8px;
   border-radius: 6px;
   font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .services-chips-grid {
@@ -520,6 +523,8 @@
   }
   
   .contact-image-wrapper {
+    position: static;
+    top: auto;
     order: -1;
     max-width: 420px;
     margin: 0 auto;

@@ -104,7 +104,7 @@ const Navbar = () => {
     <nav className="navbar">
       <div className="container navbar-container">
         <Link to="/" className="logo" onClick={handleLinkClick}>
-          <img src="/Grow Lap.webp" alt="Grow Lap Logo" className="logo-image" />
+          <img src="/Grow Lap.webp?v=2" alt="Grow Lap Logo" className="logo-image" width="45" height="45" />
           <div className="logo-text">
             <span className="logo-main">Grow <span style={{ color: 'var(--accent-orange)' }}>Lap</span></span>
           </div>
@@ -201,6 +201,9 @@ const Navbar = () => {
           </li>
           
           <li><Link to="/blog" className={location.pathname === '/blog' ? 'active' : ''} onClick={handleLinkClick}>Blog</Link></li>
+          <li className="mobile-contact-item">
+            <Link to="/contact" className={location.pathname === '/contact' ? 'active' : ''} onClick={handleLinkClick}>Contact Us</Link>
+          </li>
         </ul>
         
         <Link to="/contact" className="nav-cta">Contact Us</Link>

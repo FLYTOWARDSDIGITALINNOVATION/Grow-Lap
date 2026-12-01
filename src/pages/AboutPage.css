@@ -1286,6 +1286,7 @@
   z-index: 2;
 }
 
+.has-spoke-content h3,
 .has-spoke-content h4 {
   font-size: 1.1rem;
   margin-bottom: 0.3rem;
@@ -1449,9 +1450,9 @@
 
 .about-hero-grid {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-columns: 1fr 1.05fr;
   align-items: center;
-  gap: 3.5rem;
+  gap: 2.2rem;
 }
 
 .about-hero-btn-group {
@@ -1511,7 +1512,7 @@
   z-index: 2;
   transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
   width: 100%;
-  max-width: 540px;
+  max-width: 640px;
   background: #000000;
 }
 
@@ -1525,8 +1526,10 @@
 .about-hero-visual-img {
   width: 100%;
   height: auto;
-  max-height: 420px;
-  object-fit: contain;
+  max-height: 490px;
+  object-fit: cover;
+  transform: scale(1.14);
+  transform-origin: center 45%;
   display: block;
 }
 
@@ -1615,7 +1618,7 @@
 
 .about-who-img-main {
   width: 100%;
-  height: 260px;
+  height: 380px;
   object-fit: cover;
   border-radius: 16px;
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -1666,10 +1669,10 @@
   backdrop-filter: blur(8px);
 }
 
-.about-stat-card:nth-child(1) { background-image: linear-gradient(rgba(15, 15, 18, 0.72), rgba(15, 15, 18, 0.72)), url('/bg-clients.webp'); }
-.about-stat-card:nth-child(2) { background-image: linear-gradient(rgba(15, 15, 18, 0.72), rgba(15, 15, 18, 0.72)), url('/bg-projects.webp'); }
-.about-stat-card:nth-child(3) { background-image: linear-gradient(rgba(15, 15, 18, 0.72), rgba(15, 15, 18, 0.72)), url('/bg-team.webp'); }
-.about-stat-card:nth-child(4) { background-image: linear-gradient(rgba(15, 15, 18, 0.72), rgba(15, 15, 18, 0.72)), url('/bg-experience.webp'); }
+.about-stat-card:nth-child(1) { background-image: linear-gradient(rgba(15, 15, 18, 0.72), rgba(15, 15, 18, 0.72)), url('/bg-clients.jpg'); }
+.about-stat-card:nth-child(2) { background-image: linear-gradient(rgba(15, 15, 18, 0.72), rgba(15, 15, 18, 0.72)), url('/bg-projects.webp?v=2'); }
+.about-stat-card:nth-child(3) { background-image: linear-gradient(rgba(15, 15, 18, 0.72), rgba(15, 15, 18, 0.72)), url('/bg-team.webp?v=2'); }
+.about-stat-card:nth-child(4) { background-image: linear-gradient(rgba(15, 15, 18, 0.72), rgba(15, 15, 18, 0.72)), url('/bg-experience.webp?v=3'); }
 
 .about-stat-card::before {
   content: '';
@@ -1687,10 +1690,10 @@
   box-shadow: 0 15px 35px rgba(255, 94, 0, 0.2);
 }
 
-.about-stat-card:nth-child(1):hover { background-image: linear-gradient(rgba(15, 15, 18, 0.48), rgba(15, 15, 18, 0.48)), url('/bg-clients.webp'); }
-.about-stat-card:nth-child(2):hover { background-image: linear-gradient(rgba(15, 15, 18, 0.48), rgba(15, 15, 18, 0.48)), url('/bg-projects.webp'); }
-.about-stat-card:nth-child(3):hover { background-image: linear-gradient(rgba(15, 15, 18, 0.48), rgba(15, 15, 18, 0.48)), url('/bg-team.webp'); }
-.about-stat-card:nth-child(4):hover { background-image: linear-gradient(rgba(15, 15, 18, 0.48), rgba(15, 15, 18, 0.48)), url('/bg-experience.webp'); }
+.about-stat-card:nth-child(1):hover { background-image: linear-gradient(rgba(15, 15, 18, 0.48), rgba(15, 15, 18, 0.48)), url('/bg-clients.jpg'); }
+.about-stat-card:nth-child(2):hover { background-image: linear-gradient(rgba(15, 15, 18, 0.48), rgba(15, 15, 18, 0.48)), url('/bg-projects.webp?v=2'); }
+.about-stat-card:nth-child(3):hover { background-image: linear-gradient(rgba(15, 15, 18, 0.48), rgba(15, 15, 18, 0.48)), url('/bg-team.webp?v=2'); }
+.about-stat-card:nth-child(4):hover { background-image: linear-gradient(rgba(15, 15, 18, 0.48), rgba(15, 15, 18, 0.48)), url('/bg-experience.webp?v=3'); }
 
 .about-stat-card:hover::before {
   opacity: 1;

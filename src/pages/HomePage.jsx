@@ -40,7 +40,7 @@ const HeroSection = () => {
       
       <div className="hero-video-bg-container">
         <picture>
-          <source media="(max-width: 992px)" srcSet="/hero-bg-mobile.webp" />
+          <source media="(max-width: 992px)" srcSet="/hero-bg-mobile.jpg" />
           <img src="/hero-bg.webp" alt="Grow Lap Digital Marketing" className="hero-bg-img" />
         </picture>
       </div>
@@ -189,7 +189,7 @@ const ServicesSection = () => {
               </div>
               <div className="csc-content-box">
                 <span className="csc-number">{category.id} — CATEGORY</span>
-                <h4>{category.title}</h4>
+                <h3>{category.title}</h3>
                 <p className="csc-desc">{category.description}</p>
 
                 <div className="csc-subservices">
@@ -288,7 +288,7 @@ const WhyDifferentSection = () => {
 
           <div className={`why-image-side ${isVisible ? 'slide-in-right' : 'hidden-right'}`}>
             <div className="why-image-wrapper">
-              <img src="/why-we-are-different.webp" alt="Why Choose Grow Lap as Your Digital Marketing Company" className="why-image" />
+              <img src="/why-we-are-different.webp" alt="Why Choose Grow Lap as Your Digital Marketing Company" className="why-image" width="682" height="1024" />
             </div>
           </div>
         </div>
@@ -536,7 +536,7 @@ const IndustrySection = () => {
                   <div className="has-spoke-icon">{item.icon}</div>
                 </div>
                 <div className="has-spoke-content">
-                  <h4>{item.name}</h4>
+                  <span className="has-spoke-title">{item.name}</span>
                   <p>{item.desc}</p>
                 </div>
               </Link>
@@ -574,7 +574,7 @@ const IndustrySection = () => {
                   <div className="has-spoke-icon">{item.icon}</div>
                 </div>
                 <div className="has-spoke-content">
-                  <h4>{item.name}</h4>
+                  <span className="has-spoke-title">{item.name}</span>
                   <p>{item.desc}</p>
                 </div>
               </Link>
@@ -662,7 +662,7 @@ const testimonials = [
     name: "Eve’s Era", 
     role: "", 
     content: "Working with Grow Lap has been a great experience. Their creative shoots, video editing, and Instagram marketing have helped us present our brand in a fresh and engaging way. Now they also handle our SEO to improve our online visibility. We love their creative ideas, ongoing support and dedication!", 
-    image: 'https://picsum.photos/seed/evesera/100/100' 
+    image: '/eves-era-logo.jpg' 
   },
   { 
     name: "EToSM Technology", 
@@ -674,7 +674,7 @@ const testimonials = [
     name: "High Grip Socks", 
     role: "", 
     content: "We were looking for support with our digital marketing, and Grow Lap has been a helpful partner. Their team brings fresh ideas and helps us showcase our brand online. It's been a positive experience working with them.", 
-    image: 'https://picsum.photos/seed/highgrip/100/100' 
+    image: '/highgrip-logo.png' 
   }
 ];
 
@@ -703,7 +703,7 @@ const TestimonialsSection = () => {
                 <div className="testimonials-author">
                   <img src={testimonial.image} alt={testimonial.name} className="author-image" />
                   <div>
-                    <h4>{testimonial.name}</h4>
+                    <span className="author-name">{testimonial.name}</span>
                     {testimonial.role && <p>{testimonial.role}</p>}
                   </div>
                 </div>

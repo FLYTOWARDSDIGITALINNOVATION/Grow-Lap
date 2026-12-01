@@ -20,7 +20,7 @@ const Footer = () => {
           {/* Column 1: Logo & Company Contact Details */}
           <div className="footer-col-mono">
             <Link to="/" className="footer-brand">
-              <img src="/Grow Lap.webp" alt="Grow Lap Logo" className="footer-logo-image" />
+              <img src="/Grow Lap.webp?v=2" alt="Grow Lap Logo" className="footer-logo-image" width="55" height="55" />
               <div className="footer-logo-text">
                 <span className="footer-logo-main">Grow <span style={{ color: 'var(--accent-orange)' }}>Lap</span></span>
               </div>
@@ -37,7 +37,7 @@ const Footer = () => {
 
           {/* Column 2: Company Info */}
           <div className="footer-col-mono">
-            <h4 className="mono-title">Company Info</h4>
+            <span className="mono-title">Company Info</span>
             <ul className="mono-links">
               <li><Link to="/">Home</Link></li>
               <li><Link to="/about">About Us</Link></li>
@@ -52,7 +52,7 @@ const Footer = () => {
 
           {/* Column 3: All Our Services */}
           <div className="footer-col-mono">
-            <h4 className="mono-title">All Our Services</h4>
+            <span className="mono-title">All Our Services</span>
             <ul className="mono-links">
               <li><Link to="/services">Digital marketing</Link></li>
               <li><Link to="/services/digital-marketing/seo">SEO</Link></li>
@@ -64,7 +64,7 @@ const Footer = () => {
 
           {/* Column 4: Follow Us */}
           <div className="footer-col-mono">
-            <h4 className="mono-title">Follow Us</h4>
+            <span className="mono-title">Follow Us</span>
             <ul className="mono-links social-mono-links">
               <li>
                 <a href="https://www.instagram.com/growlap_?igsh=c3JjbG5zeHczY2hm" target="_blank" rel="noopener noreferrer">
@@ -88,7 +88,7 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="footer-mono-bottom">
-          <p>© 2026 Grow Lap Digital Innovation. All Rights Reserved. &nbsp;|&nbsp; <Link to="/privacy" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none' }}>Privacy Policy</Link> &nbsp;|&nbsp; <Link to="/terms" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none' }}>Terms &amp; Conditions</Link></p>
+          <p>© 2026 Grow Lap Digital Innovation. All Rights Reserved. &nbsp;|&nbsp; <Link to="/privacy">Privacy Policy</Link> &nbsp;|&nbsp; <Link to="/terms">Terms &amp; Conditions</Link></p>
         </div>
       </div>
     </footer>

@@ -179,9 +179,9 @@ const ServicesPage = () => {
           <div className="services-bottom-cta">
             <div className="services-cta-center">
               <span className="cta-kicker text-accent">GET STARTED</span>
-              <h3 className="cta-banner-title">
+              <span className="cta-banner-title">
                 Let's Grow Your <span className="text-accent">Business Together</span>
-              </h3>
+              </span>
               <p className="cta-banner-desc">
                 Looking to grow your business? We’re here to help with marketing, professional shoots, editing, and business development.
               </p>

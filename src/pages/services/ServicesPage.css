@@ -537,8 +537,10 @@
 }
 
 .cta-banner-title {
+  display: block;
   font-size: 1.45rem;
   font-weight: 800;
+  line-height: 1.2;
   color: #ffffff;
   margin-bottom: 0.4rem;
 }

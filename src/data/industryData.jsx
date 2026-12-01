@@ -1,6 +1,6 @@
 import realEstateStrategy1 from '../assets/images/real-estate-strategy-1.webp';
 import realEstateBanner from '../assets/images/real-estate-banner.png';
-import realEstateHeroLand from '../assets/images/real-estate-hero-land.jpg';
+import realEstateHeroLand from '../assets/images/real-estate-hero-land.webp';
 import realEstateImg from '../assets/images/real-estate.webp';
 import clothingBrandImg from '../assets/images/clothing-brand.webp';
 import manufacturingImg from '../assets/images/manufacturing.webp';
@@ -109,86 +109,69 @@ export const industryData = {
       kicker: 'PROVEN MARKETING STRATEGIES',
       title: 'Key Digital Marketing Strategies for Real Estate',
       introParagraphs: [
-        'A good real estate marketing plan should focus on reaching the right people, providing useful property information and making it easy for buyers to get in touch.',
-        'Here are five practical digital marketing strategies for real estate businesses.'
+        'Digital marketing helps real estate businesses promote properties, reach buyers and generate enquiries. Here are five ways to grow your business online.'
       ],
       strategies: [
         {
-          num: '01.',
+          num: '01',
           title: 'Social Media Marketing for Real Estate',
           image: realEstateStrategy1,
-          intro: 'Social media platforms like Facebook, Instagram and LinkedIn help real estate businesses show their properties, share new project updates and connect with people who are looking for a place to buy.',
-          listTitle: 'Ways to use social media:',
+          intro: 'Showcase your properties and connect with potential buyers through social media.',
           bullets: [
-            'Post property tours that show the layout and key features.',
-            'Share construction progress and new project announcements.',
-            'Publish genuine customer reviews and project handover updates.',
-            'Run targeted ads to promote specific properties.',
-            'Reply to enquiries and guide interested buyers on the next steps.'
+            'Share property photos and virtual tours.',
+            'Post project updates and new launches.',
+            'Share customer reviews.',
+            'Promote properties through targeted ads.'
           ]
         },
         {
-          num: '02.',
+          num: '02',
           title: 'SEO for Real Estate Websites',
           image: '/seo.webp',
-          intro: 'When people search Google for properties in a particular area SEO helps your website appear in relevant search results. Use location based keywords, write clear property descriptions and keep your website easy to use so potential buyers can find the properties they are looking for.',
-          listTitle: 'Ways to improve SEO for real estate websites:',
+          intro: 'SEO helps buyers find your properties when they search online for homes in specific locations.',
           bullets: [
-            'Use keywords such as "flats for sale in Chennai" in relevant pages.',
-            'Share property prices, locations and features so buyers can easily understand what you offer.',
-            'Make your website easy to browse on mobile phones.',
-            'Keep your Google Business Profile updated with the correct contact details and business information.',
-            'Write simple blogs that answer common questions about buying property and choosing the right location.'
+            'Use location-based keywords like "flats for sale in Chennai".',
+            'Add clear property details and prices.',
+            'Optimise your website for mobile users.',
+            'Keep your Google Business Profile updated.'
           ]
         },
         {
-          num: '03.',
+          num: '03',
           title: 'Building a Strong Real Estate Brand',
           image: '/personal-branding.webp',
-          intro: 'When people look for a property they want to know they can trust the company they are dealing with. A good real estate brand helps buyers recognise your business and understand what makes it different from others.',
-          listTitle: 'Ways to build your real estate brand:',
+          intro: 'A recognisable brand helps buyers understand your business and feel confident about your properties.',
           bullets: [
-            'Use the same logo and colours on your website and social media pages.',
-            'Keep your website simple and make your contact details easy to find.',
-            'Share real property photos and correct information about your projects.',
-            'Show completed projects and genuine customer reviews.',
-            'Explain your services and the locations you cover.',
-            'Answer buyers\' questions honestly and clearly.'
-          ],
-          closingNote: 'A professional and consistent brand helps buyers feel more comfortable contacting your business and learning about your properties.'
+            'Maintain consistent branding across platforms.',
+            'Share genuine property photos and information.',
+            'Showcase completed projects and customer reviews.',
+            'Make your website and contact details easy to find.'
+          ]
         },
         {
-          num: '04.',
+          num: '04',
           title: 'Online Advertising for Real Estate',
           image: '/google ad.webp',
-          intro: 'When you have a property for sale, you need to let people know about it. Posting on your website or social media may not always reach the buyers you are looking for. Online ads can help you show your properties to people searching for homes in a particular area.',
-          example: 'For example, if you are selling flats in Chennai, you can run ads featuring the property photos, price, location, and other details. This helps people who are looking for a flat in Chennai find out about your property.',
-          listTitle: 'Ways to advertise real estate online:',
+          intro: 'Online ads help you promote properties to people interested in buying homes, apartments or plots.',
           bullets: [
-            'Google Ads: Your property ads can appear when people search for flats, houses or plots on Google.',
-            'Facebook and Instagram Ads: Post photos and videos of your properties to reach people who may want to buy.',
-            'Property Enquiry Ads: Allow people to send their name and contact details if they are interested in a property.',
-            'Video Ads: Show the room layouts, surrounding views and project features to help buyers see what the property looks like.',
-            'Retargeting Ads: Show ads to people who have already visited your website or social media pages, reminding them of the properties they viewed.'
-          ],
-          closingNote: 'With online ads, you can reach the right buyers, increase enquiries and promote your properties faster.'
+            'Google Ads: Reach people searching for properties.',
+            'Social Media Ads: Promote properties on Facebook and Instagram.',
+            'Enquiry Ads: Collect leads from interested buyers.',
+            'Video Ads: Showcase property features and facilities.'
+          ]
         },
         {
-          num: '05.',
+          num: '05',
           title: 'Content Marketing for Real Estate',
           image: '/reels shoot.webp',
-          intro: 'Buying a property is a big decision and people spend a lot of time researching before they contact a builder or agent. Content marketing helps you share helpful information that answers buyers\' questions and builds trust.',
-          listTitle: 'Content ideas for real estate businesses:',
+          intro: "Useful content answers buyers' questions and helps them learn about your properties and locations.",
           bullets: [
-            'Property Tour Videos: Show the layout, rooms and key features of your projects.',
-            'Location and Area Guides: Explain what makes the neighbourhood a good place to live, including schools, hospitals, transport and shopping areas.',
-            'Buyer Guides and Tips: Share simple advice on home loans, property registration, legal checks and choosing the right property.',
-            'Market Updates: Share basic information on property trends and price changes in your city.',
-            'Customer Reviews and Testimonials: Share stories of happy buyers who purchased homes from you.',
-            'Construction Updates: Post regular photos or short videos showing how a project is progressing.'
-          ],
-          example: 'For example, if someone is looking to buy their first home, a simple guide explaining the home loan process or the checklist for buying a flat can help them feel more confident and they are more likely to remember your business when they are ready to buy.',
-          closingNote: 'Helpful content not only attracts buyers to your website and social media, but also positions your business as a trusted and experienced real estate brand.'
+            'Blogs: Share property buying tips.',
+            'Videos: Showcase property tours.',
+            'Location Guides: Highlight nearby facilities.',
+            'Project Updates: Share new launches and construction progress.',
+            'Buying Guides: Help buyers understand the purchasing process.'
+          ]
         }
       ],
       cta: 'Need the Right Digital Marketing Strategy for Real Estate?'
