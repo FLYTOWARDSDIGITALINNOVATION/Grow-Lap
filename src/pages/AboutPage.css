@@ -187,24 +187,24 @@
 /* Scroll Animations */
 .about-hidden-left {
   opacity: 0;
-  transform: translateX(-80px);
+  transform: translateY(24px);
 }
 
 .about-slide-in-left {
   opacity: 1;
-  transform: translateX(0);
-  transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+  transform: translateY(0);
+  transition: opacity 0.7s cubic-bezier(0.25, 1, 0.5, 1), transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
 .about-hidden-right {
   opacity: 0;
-  transform: translateX(80px);
+  transform: translateY(24px);
 }
 
 .about-slide-in-right {
   opacity: 1;
-  transform: translateX(0);
-  transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+  transform: translateY(0);
+  transition: opacity 0.7s cubic-bezier(0.25, 1, 0.5, 1), transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
 /* Why Marketing Matters Section */
@@ -269,14 +269,14 @@
 
 /* Hero Section Animations */
 .about-hero-text {
-  animation: heroSlideInLeft 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+  animation: heroSlideInLeft 0.6s cubic-bezier(0.25, 1, 0.5, 1) forwards;
   opacity: 0;
-  transform: translateX(-50px);
+  transform: translateY(16px);
 }
 
 @keyframes heroSlideInLeft {
-  0% { opacity: 0; transform: translateX(-50px); }
-  100% { opacity: 1; transform: translateX(0); }
+  0% { opacity: 0; transform: translateY(16px); }
+  100% { opacity: 1; transform: translateY(0); }
 }
 
 .about-hero-image {
@@ -799,15 +799,15 @@
 }
 .slide-hidden-left {
   opacity: 0;
-  transform: translateX(-100px);
+  transform: translateY(24px);
 }
 .slide-hidden-right {
   opacity: 0;
-  transform: translateX(100px);
+  transform: translateY(24px);
 }
 .slide-in-active {
   opacity: 1 !important;
-  transform: translateX(0) !important;
+  transform: translateY(0) !important;
 }
 
 /* Premium CTA Section */
