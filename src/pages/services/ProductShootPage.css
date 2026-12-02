@@ -420,3 +420,93 @@
     font-size: 2.5rem;
   }
 }
+
+/* Responsive Enhancements (product-shoot) */
+@media (max-width: 992px) {
+  .product-shoot-hero {
+    text-align: center;
+    padding: 3rem 0 4rem;
+  }
+  .product-shoot-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
+  }
+  .product-shoot-hero-desc {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    margin-bottom: 1.5rem !important;
+  }
+  .product-shoot-orbit-container {
+    max-width: 300px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-shoot-services-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .product-shoot-service-card {
+    padding: 1.25rem;
+  }
+  .product-shoot-tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+  }
+  .product-shoot-process-timeline::before {
+    left: 18px;
+  }
+  .product-shoot-step-card {
+    margin-left: 38px;
+    padding: 1.35rem 1.15rem;
+  }
+  .product-shoot-step-number {
+    left: -38px;
+    width: 32px;
+    height: 32px;
+    font-size: 0.95rem;
+    top: 20px;
+  }
+  .product-shoot-faq-item {
+    padding: 1.15rem;
+  }
+  .product-shoot-faq-item summary {
+    font-size: 1.05rem;
+  }
+  .product-shoot-cta-section {
+    padding: 4rem 0 !important;
+  }
+  .product-shoot-cta-title {
+    font-size: clamp(1.5rem, 6vw, 2.1rem) !important;
+  }
+  .product-shoot-cta-desc {
+    font-size: 1rem !important;
+    margin-bottom: 2rem !important;
+  }
+  .product-shoot-cta-btn {
+    padding: 13px 24px !important;
+    font-size: 1rem !important;
+    width: 100%;
+    max-width: 360px;
+    justify-content: center !important;
+    display: inline-flex !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-shoot-tools-grid {
+    grid-template-columns: 1fr;
+  }
+  .product-shoot-step-card {
+    margin-left: 32px;
+    padding: 1.15rem 1rem;
+  }
+  .product-shoot-step-number {
+    left: -32px;
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+}

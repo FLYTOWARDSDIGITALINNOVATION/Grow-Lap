@@ -413,3 +413,92 @@
   }
 }
 
+/* Responsive Enhancements (personal) */
+@media (max-width: 992px) {
+  .personal-hero {
+    text-align: center;
+    padding: 3rem 0 4rem;
+  }
+  .personal-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
+  }
+  .personal-hero-desc {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    margin-bottom: 1.5rem !important;
+  }
+  .personal-orbit-container {
+    max-width: 300px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .personal-services-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .personal-service-card {
+    padding: 1.25rem;
+  }
+  .personal-tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+  }
+  .personal-process-timeline::before {
+    left: 18px;
+  }
+  .personal-step-card {
+    margin-left: 38px;
+    padding: 1.35rem 1.15rem;
+  }
+  .personal-step-number {
+    left: -38px;
+    width: 32px;
+    height: 32px;
+    font-size: 0.95rem;
+    top: 20px;
+  }
+  .personal-faq-item {
+    padding: 1.15rem;
+  }
+  .personal-faq-item summary {
+    font-size: 1.05rem;
+  }
+  .personal-cta-section {
+    padding: 4rem 0 !important;
+  }
+  .personal-cta-title {
+    font-size: clamp(1.5rem, 6vw, 2.1rem) !important;
+  }
+  .personal-cta-desc {
+    font-size: 1rem !important;
+    margin-bottom: 2rem !important;
+  }
+  .personal-cta-btn {
+    padding: 13px 24px !important;
+    font-size: 1rem !important;
+    width: 100%;
+    max-width: 360px;
+    justify-content: center !important;
+    display: inline-flex !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .personal-tools-grid {
+    grid-template-columns: 1fr;
+  }
+  .personal-step-card {
+    margin-left: 32px;
+    padding: 1.15rem 1rem;
+  }
+  .personal-step-number {
+    left: -32px;
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+}

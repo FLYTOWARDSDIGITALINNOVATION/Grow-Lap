@@ -391,6 +391,13 @@
     padding: 0.65rem 1.2rem;
     font-size: 0.78rem;
   }
+  .mega-menu-inner {
+    gap: 1.5rem;
+    padding: 0 1.25rem;
+  }
+  .mega-menu-link {
+    font-size: 0.86rem !important;
+  }
 }
 
 @media (max-width: 1024px) {
@@ -402,6 +409,13 @@
     color: #fff;
     cursor: pointer;
     z-index: 1100;
+    order: 3;
+  }
+
+  .nav-cta {
+    margin-left: auto;
+    margin-right: 1rem;
+    order: 2;
   }
 
   .navbar .btn-primary {
@@ -412,14 +426,14 @@
     position: fixed;
     top: 0;
     right: -100%;
-    width: min(300px, 80vw);
+    width: min(320px, 84vw);
     height: auto;
-    max-height: 100vh;
+    max-height: 100dvh;
     border-bottom-left-radius: 20px;
     background-color: var(--bg-dark);
     display: flex;
     flex-direction: column;
-    padding: 80px 30px 30px;
+    padding: 80px 24px 28px;
     transition: right 0.4s ease-in-out;
     box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
     z-index: 1050;

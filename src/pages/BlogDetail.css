@@ -125,3 +125,34 @@
   font-size: 1.5rem;
   color: var(--accent-orange);
 }
+
+.blog-detail-body table,
+.blog-detail-body pre {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.blog-detail-body iframe {
+  max-width: 100%;
+}
+
+@media (max-width: 992px) {
+  .blog-detail-title {
+    font-size: 2.3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .blog-detail-title {
+    font-size: clamp(1.5rem, 6vw, 2rem);
+    text-align: left !important;
+  }
+  .blog-detail-body {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+  .blog-detail-content-wrapper {
+    margin-top: 2rem;
+  }
+}

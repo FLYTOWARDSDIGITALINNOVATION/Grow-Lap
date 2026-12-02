@@ -269,3 +269,16 @@
     padding: 3rem 2rem;
   }
 }
+
+@media (max-width: 480px) {
+  .admin-form-side {
+    padding: 2rem 1.25rem;
+  }
+  .admin-login-header h2 {
+    font-size: 1.7rem;
+  }
+  .admin-btn-pill {
+    width: 100%;
+    padding: 0.9rem 1.5rem;
+  }
+}

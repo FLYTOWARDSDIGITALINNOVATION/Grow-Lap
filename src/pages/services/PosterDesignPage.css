@@ -420,3 +420,93 @@
     font-size: 2.5rem;
   }
 }
+
+/* Responsive Enhancements (poster-design) */
+@media (max-width: 992px) {
+  .poster-design-hero {
+    text-align: center;
+    padding: 3rem 0 4rem;
+  }
+  .poster-design-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
+  }
+  .poster-design-hero-desc {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    margin-bottom: 1.5rem !important;
+  }
+  .poster-design-orbit-container {
+    max-width: 300px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .poster-design-services-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .poster-design-service-card {
+    padding: 1.25rem;
+  }
+  .poster-design-tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+  }
+  .poster-design-process-timeline::before {
+    left: 18px;
+  }
+  .poster-design-step-card {
+    margin-left: 38px;
+    padding: 1.35rem 1.15rem;
+  }
+  .poster-design-step-number {
+    left: -38px;
+    width: 32px;
+    height: 32px;
+    font-size: 0.95rem;
+    top: 20px;
+  }
+  .poster-design-faq-item {
+    padding: 1.15rem;
+  }
+  .poster-design-faq-item summary {
+    font-size: 1.05rem;
+  }
+  .poster-design-cta-section {
+    padding: 4rem 0 !important;
+  }
+  .poster-design-cta-title {
+    font-size: clamp(1.5rem, 6vw, 2.1rem) !important;
+  }
+  .poster-design-cta-desc {
+    font-size: 1rem !important;
+    margin-bottom: 2rem !important;
+  }
+  .poster-design-cta-btn {
+    padding: 13px 24px !important;
+    font-size: 1rem !important;
+    width: 100%;
+    max-width: 360px;
+    justify-content: center !important;
+    display: inline-flex !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .poster-design-tools-grid {
+    grid-template-columns: 1fr;
+  }
+  .poster-design-step-card {
+    margin-left: 32px;
+    padding: 1.15rem 1rem;
+  }
+  .poster-design-step-number {
+    left: -32px;
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+}

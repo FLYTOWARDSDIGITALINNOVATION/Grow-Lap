@@ -513,7 +513,7 @@
 
 .sd-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
   gap: 2.5rem;
 }
 
@@ -761,21 +761,68 @@
 
 @media (max-width: 576px) {
   .sd-hero-title {
-    font-size: 2.2rem;
+    font-size: 1.75rem;
   }
   .sd-hero-buttons {
     flex-direction: column;
     align-items: stretch;
     gap: 1rem;
   }
+  .sd-btn {
+    justify-content: center;
+    text-align: center;
+  }
   .sd-btn-or {
     display: none;
   }
+  .sd-overview-section,
+  .sd-subservices-section,
+  .industry-overview-section,
+  .industry-strategies-section,
+  .industry-why-section,
+  .industry-guide-section,
+  .industry-faq-centered-section {
+    padding: 3.5rem 0;
+  }
+  .sd-cta {
+    padding: 3rem 1.4rem;
+    margin-top: 3.5rem;
+  }
   .sd-cta h2 {
-    font-size: 2rem;
+    font-size: 1.8rem;
+  }
+  .sd-cta p {
+    font-size: 1rem;
+    margin-bottom: 1.8rem;
+  }
+  .sd-cta-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.9rem 1.5rem;
   }
   .sd-quote-form {
     padding: 1.5rem;
+  }
+  .sd-premium-card {
+    padding: 1.75rem 1.35rem;
+  }
+  .industry-cta-banner-content {
+    padding: 2rem 1.35rem 1.5rem;
+  }
+  .industry-cta-banner-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 20px;
+  }
+  .industry-faq-card-header {
+    padding: 1rem 1.1rem;
+    gap: 0.75rem;
+  }
+  .industry-faq-q-text {
+    font-size: 0.98rem;
+  }
+  .industry-faq-card-body {
+    padding: 0 1.1rem 1.25rem;
   }
   .sd-hub-circle {
     width: 200px;

@@ -8,7 +8,7 @@
    Section 1: Intro Header
    ========================================================================== */
 .sp-intro {
-  margin-top: clamp(100px, 12vw, 150px);
+  margin-top: 0;
   margin-bottom: 3.5rem;
   text-align: center;
 }
@@ -581,6 +581,21 @@
 /* ==========================================================================
    Responsive Adaptations
    ========================================================================== */
+@media (max-width: 1180px) {
+  .tree-connector-visual {
+    display: none;
+  }
+  .card-top-stem {
+    display: none;
+  }
+  .sub-services-grid.grid-items-9,
+  .sub-services-grid.grid-items-5 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+}
+
 @media (max-width: 1024px) {
   .service-core-tabs {
     gap: 1rem;
@@ -601,14 +616,10 @@
     grid-template-columns: 1fr;
     gap: 0.75rem;
   }
-  .tree-connector-visual {
-    display: none;
-  }
-  .card-top-stem {
-    display: none;
-  }
+  .sub-services-grid.grid-items-9,
+  .sub-services-grid.grid-items-5,
   .sub-services-grid {
-    grid-template-columns: repeat(2, 1fr) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 0.85rem;
     margin-top: 1.5rem;
   }
@@ -631,8 +642,10 @@
 }
 
 @media (max-width: 480px) {
+  .sub-services-grid.grid-items-9,
+  .sub-services-grid.grid-items-5,
   .sub-services-grid {
-    grid-template-columns: repeat(2, 1fr) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 0.65rem;
   }
   .tree-sub-card {
@@ -646,6 +659,14 @@
     font-size: 0.8rem;
   }
   .service-tree-card {
-    padding: 1.5rem 1rem 2rem;
+    padding: 1rem 0 2rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .sub-services-grid.grid-items-9,
+  .sub-services-grid.grid-items-5,
+  .sub-services-grid {
+    grid-template-columns: 1fr !important;
   }
 }

@@ -232,8 +232,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -469,8 +468,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -635,8 +633,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -801,8 +798,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -965,8 +961,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -1167,8 +1162,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -1332,8 +1326,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -1497,8 +1490,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -1662,8 +1654,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -1827,8 +1818,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -1992,8 +1982,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -2157,8 +2146,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -2322,8 +2310,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -2487,8 +2474,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -2652,8 +2638,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -2815,8 +2800,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -2980,8 +2964,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -3145,8 +3128,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -3310,8 +3292,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',
@@ -3542,8 +3523,7 @@ export const industryData = {
           title: 'Support as Your Business Grows',
           desc: 'Your marketing needs may change when you launch a new project or add more properties. We can help you adjust your marketing activities as your business needs change.'
         }
-      ],
-      closingNote: 'At Grow Lap, we aim to make it easier for real estate businesses to manage their online promotion and present their properties to potential buyers.'
+      ]
     },
     section6: {
       kicker: 'STEP-BY-STEP BLUEPRINT',

@@ -506,6 +506,8 @@ a.terms-contact-value:hover {
   }
 
   .terms-hero-visual {
+    flex: 0 0 auto;
+    width: 100%;
     margin-top: 10px;
   }
 }
@@ -539,5 +541,10 @@ a.terms-contact-value:hover {
 
   .terms-contact-col {
     gap: 12px;
+  }
+
+  .terms-contact-value {
+    white-space: normal;
+    word-break: break-word;
   }
 }

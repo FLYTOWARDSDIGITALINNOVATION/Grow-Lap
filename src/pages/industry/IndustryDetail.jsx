@@ -696,13 +696,6 @@ const IndustryDetail = () => {
                 </div>
               ))}
             </div>
-
-            {/* Closing Note Box */}
-            {industry.section5.closingNote && (
-              <div className="industry-why-closing-box">
-                <p>{industry.section5.closingNote}</p>
-              </div>
-            )}
           </div>
         </section>
       )}

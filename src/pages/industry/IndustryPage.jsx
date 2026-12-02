@@ -3,10 +3,11 @@ import { Link } from 'react-router-dom';
 import { FaCheckCircle } from 'react-icons/fa';
 import { industries } from '../../data/industries';
 import SEO from '../../components/SEO';
+import '../HomePage.css';
 
 const IndustryPage = () => {
   return (
-    <div className="industry-page-wrapper" style={{ minHeight: '80vh', paddingTop: '140px' }}>
+    <div className="industry-page-wrapper" style={{ minHeight: '80vh' }}>
       <SEO 
         title="Industry-Specific Digital Marketing Services | Grow Lap" 
         description="Explore industry-specific digital marketing services from Grow Lap. We help businesses reach the right audience, build their brand, and grow online."

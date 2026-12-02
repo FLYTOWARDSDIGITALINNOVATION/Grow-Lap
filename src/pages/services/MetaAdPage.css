@@ -478,3 +478,97 @@
     top: 25px;
   }
 }
+
+/* Responsive Enhancements (meta) */
+@media (max-width: 992px) {
+  .meta-hero {
+    text-align: center;
+    padding: 3rem 0 4rem;
+  }
+  .meta-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
+  }
+  .meta-hero-desc {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    margin-bottom: 1.5rem !important;
+  }
+  .meta-glass-dashboard {
+    width: 280px;
+    height: 280px;
+  }
+  .meta-floating-card.top-left { left: 0; }
+  .meta-floating-card.bottom-right { right: 0; }
+  .meta-dec-ring.r1 { width: 260px; height: 260px; }
+  .meta-dec-ring.r2 { width: 320px; height: 320px; }
+}
+
+@media (max-width: 768px) {
+  .meta-services-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .meta-service-card {
+    padding: 1.25rem;
+  }
+  .meta-tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+  }
+  .meta-process-timeline::before {
+    left: 18px;
+  }
+  .meta-step-card {
+    margin-left: 38px;
+    padding: 1.35rem 1.15rem;
+  }
+  .meta-step-number {
+    left: -38px;
+    width: 32px;
+    height: 32px;
+    font-size: 0.95rem;
+    top: 20px;
+  }
+  .meta-faq-item {
+    padding: 1.15rem;
+  }
+  .meta-faq-item summary {
+    font-size: 1.05rem;
+  }
+  .meta-cta-section {
+    padding: 4rem 0 !important;
+  }
+  .meta-cta-title {
+    font-size: clamp(1.5rem, 6vw, 2.1rem) !important;
+  }
+  .meta-cta-desc {
+    font-size: 1rem !important;
+    margin-bottom: 2rem !important;
+  }
+  .meta-cta-btn {
+    padding: 13px 24px !important;
+    font-size: 1rem !important;
+    width: 100%;
+    max-width: 360px;
+    justify-content: center !important;
+    display: inline-flex !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .meta-tools-grid {
+    grid-template-columns: 1fr;
+  }
+  .meta-step-card {
+    margin-left: 32px;
+    padding: 1.15rem 1rem;
+  }
+  .meta-step-number {
+    left: -32px;
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+}

@@ -700,3 +700,117 @@
   background-color: var(--accent-orange);
   color: #fff;
 }
+
+@media (max-width: 992px) {
+  .admin-dashboard-wrapper {
+    padding: 3rem 1.25rem;
+  }
+  .admin-topbar {
+    padding: 1.4rem 1.5rem;
+    gap: 1rem;
+  }
+  .admin-greeting h1 {
+    font-size: 2.1rem;
+  }
+  .studio-title {
+    font-size: 2.8rem;
+  }
+  .studio-toolbar {
+    flex-wrap: wrap;
+    border-radius: 16px;
+    padding: 0.75rem;
+    gap: 0.75rem;
+    top: 80px;
+  }
+  .toolbar-left {
+    flex-wrap: wrap;
+    padding-left: 0;
+    gap: 4px;
+  }
+  .toolbar-right {
+    width: 100%;
+    justify-content: flex-end;
+    padding-right: 0;
+  }
+  .studio-title-input {
+    font-size: 2.4rem;
+  }
+  .studio-manage-container {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-dashboard-wrapper {
+    padding: 2rem 1rem;
+  }
+  .admin-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.25rem;
+  }
+  .admin-greeting h1 {
+    font-size: 1.8rem;
+  }
+  .admin-logout-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .studio-title {
+    font-size: 2rem;
+  }
+  .studio-tabs {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .studio-tab-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.85rem 1.25rem;
+  }
+  .studio-editor-container {
+    padding: 1.25rem;
+    border-radius: 16px;
+  }
+  .studio-toolbar {
+    position: static;
+  }
+  .toolbar-divider {
+    display: none;
+  }
+  .studio-cover-upload {
+    height: 220px;
+    padding: 1rem;
+  }
+  .studio-title-input {
+    font-size: 1.65rem;
+  }
+  .studio-content-textarea {
+    font-size: 1rem;
+    min-height: 260px;
+  }
+  .manage-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.25rem;
+  }
+  .manage-item-img {
+    width: 100%;
+    height: 160px;
+  }
+  .manage-item-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .crop-modal-container {
+    width: 95% !important;
+    height: 85vh;
+  }
+  .crop-modal-header,
+  .crop-modal-footer {
+    padding: 1rem 1.25rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

@@ -219,6 +219,13 @@
     justify-content: center !important;
     text-align: center !important;
     width: 100%;
+    flex-wrap: wrap;
+    gap: 4px;
+    word-break: break-word;
+  }
+
+  .footer-wave svg {
+    height: 30px;
   }
 
   .mono-title {

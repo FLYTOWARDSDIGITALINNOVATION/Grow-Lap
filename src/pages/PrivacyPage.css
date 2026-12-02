@@ -532,6 +532,8 @@ a.privacy-contact-value:hover {
   }
 
   .privacy-hero-visual {
+    flex: 0 0 auto;
+    width: 100%;
     margin-top: 10px;
   }
 }
@@ -565,5 +567,10 @@ a.privacy-contact-value:hover {
 
   .privacy-contact-col {
     gap: 12px;
+  }
+
+  .privacy-contact-value {
+    white-space: normal;
+    word-break: break-word;
   }
 }

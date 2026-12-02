@@ -432,8 +432,11 @@
 }
 
 @media (max-width: 768px) {
-  .seo-hero-title {
-    font-size: 2.5rem;
+  .tree-bg-section {
+    padding: 3.5rem 0 !important;
+  }
+  .seo-services-grid {
+    grid-template-columns: 1fr;
   }
   .seo-process-timeline::before {
     left: 20px;
@@ -861,6 +864,14 @@
 }
 
 @media (max-width: 480px) {
+  .tree-grid {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+  .seo-new-grid,
+  .seo-tools-grid {
+    grid-template-columns: 1fr;
+  }
   .seo-process-timeline::before {
     left: 15px;
   }

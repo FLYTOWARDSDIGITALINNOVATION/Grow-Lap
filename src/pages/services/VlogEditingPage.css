@@ -420,3 +420,93 @@
     font-size: 2.5rem;
   }
 }
+
+/* Responsive Enhancements (vlog-editing) */
+@media (max-width: 992px) {
+  .vlog-editing-hero {
+    text-align: center;
+    padding: 3rem 0 4rem;
+  }
+  .vlog-editing-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
+  }
+  .vlog-editing-hero-desc {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    margin-bottom: 1.5rem !important;
+  }
+  .vlog-editing-orbit-container {
+    max-width: 300px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .vlog-editing-services-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .vlog-editing-service-card {
+    padding: 1.25rem;
+  }
+  .vlog-editing-tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+  }
+  .vlog-editing-process-timeline::before {
+    left: 18px;
+  }
+  .vlog-editing-step-card {
+    margin-left: 38px;
+    padding: 1.35rem 1.15rem;
+  }
+  .vlog-editing-step-number {
+    left: -38px;
+    width: 32px;
+    height: 32px;
+    font-size: 0.95rem;
+    top: 20px;
+  }
+  .vlog-editing-faq-item {
+    padding: 1.15rem;
+  }
+  .vlog-editing-faq-item summary {
+    font-size: 1.05rem;
+  }
+  .vlog-editing-cta-section {
+    padding: 4rem 0 !important;
+  }
+  .vlog-editing-cta-title {
+    font-size: clamp(1.5rem, 6vw, 2.1rem) !important;
+  }
+  .vlog-editing-cta-desc {
+    font-size: 1rem !important;
+    margin-bottom: 2rem !important;
+  }
+  .vlog-editing-cta-btn {
+    padding: 13px 24px !important;
+    font-size: 1rem !important;
+    width: 100%;
+    max-width: 360px;
+    justify-content: center !important;
+    display: inline-flex !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .vlog-editing-tools-grid {
+    grid-template-columns: 1fr;
+  }
+  .vlog-editing-step-card {
+    margin-left: 32px;
+    padding: 1.15rem 1rem;
+  }
+  .vlog-editing-step-number {
+    left: -32px;
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+}
