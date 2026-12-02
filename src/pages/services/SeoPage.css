@@ -583,12 +583,12 @@
   position: relative;
 }
 
-@media (min-width: 993px) {
+@media (min-width: 1360px) {
   .tree-branch-left {
-    transform: translateX(-5rem);
+    transform: translateX(-3rem);
   }
   .tree-branch-right {
-    transform: translateX(5rem);
+    transform: translateX(3rem);
   }
 }
 

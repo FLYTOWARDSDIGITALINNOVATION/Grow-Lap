@@ -382,14 +382,14 @@
 
 @media (max-width: 1200px) {
   .nav-links {
-    gap: 1.2rem;
+    gap: 1.25rem;
   }
   .nav-links a {
-    font-size: 0.88rem;
+    font-size: 0.9rem;
   }
   .nav-cta {
-    padding: 0.65rem 1.2rem;
-    font-size: 0.78rem;
+    padding: 0.65rem 1.3rem;
+    font-size: 0.8rem;
   }
   .mega-menu-inner {
     gap: 1.5rem;
@@ -400,7 +400,20 @@
   }
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1024px) and (min-width: 861px) {
+  .nav-links {
+    gap: 1rem;
+  }
+  .nav-links a {
+    font-size: 0.85rem;
+  }
+  .nav-cta {
+    padding: 0.6rem 1.1rem;
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 860px) {
   .mobile-menu-icon {
     display: flex;
     align-items: center;
