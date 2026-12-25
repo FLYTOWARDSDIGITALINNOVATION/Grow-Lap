@@ -30,9 +30,11 @@
 }
 
 .logo-image {
-  height: 45px; /* Adjust based on actual logo proportion */
+  height: 50px; /* Adjust based on actual logo proportion */
   width: auto;
   object-fit: contain;
+  transform: scale(3.0);
+  transform-origin: left center;
   transition: transform 0.3s ease;
 }
 
@@ -51,7 +53,7 @@
 }
 
 .logo:hover .logo-image {
-  transform: scale(1.05);
+  transform: scale(3.1);
 }
 
 .nav-links {

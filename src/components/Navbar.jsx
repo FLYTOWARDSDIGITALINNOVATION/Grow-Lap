@@ -104,10 +104,11 @@ const Navbar = () => {
     <nav className="navbar">
       <div className="container navbar-container">
         <Link to="/" className="logo" onClick={handleLinkClick}>
-          <img src="/Grow Lap.webp?v=2" alt="Grow Lap Logo" className="logo-image" width="45" height="45" />
+          {/* <img src="/Grow Lap.webp?v=2" alt="Grow Lap Logo" className="logo-image" width="45" height="45" />
           <div className="logo-text">
             <span className="logo-main">Grow <span style={{ color: 'var(--accent-orange)' }}>Lap</span></span>
-          </div>
+          </div> */}
+          <img src="/growlap-christmas-logo.png" alt="Grow Lap Logo" className="logo-image" />
         </Link>
         
         <div className="mobile-menu-icon" onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
