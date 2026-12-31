@@ -51,6 +51,7 @@ const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
 const AdminLogin = lazy(() => import('./pages/admin/AdminLogin'));
 const AdminDashboard = lazy(() => import('./pages/admin/AdminDashboard'));
 const CardPage = lazy(() => import('./pages/CardPage'));
+const DigitalAdvertisingCompanyPage = lazy(() => import('./pages/DigitalAdvertisingCompanyPage'));
 
 const PageLoader = () => (
   <div style={{ padding: '100px 20px', textAlign: 'center', minHeight: '60vh', backgroundColor: 'var(--bg-dark)', color: '#fff' }}>
@@ -71,6 +72,7 @@ function AppContent() {
           <Routes>
             <Route path="/card" element={<CardPage />} />
               <Route path="/" element={<HomePage />} />
+              <Route path="/digital-advertising-company" element={<DigitalAdvertisingCompanyPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/services" element={<ServicesPage />} />
               <Route path="/services/:categorySlug" element={<ServiceDetail />} />

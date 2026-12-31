@@ -1,0 +1,84 @@
+/* ==========================================================================
+   DigitalAdvertisingCompanyPage.css - Animations & Interactive Transitions
+   ========================================================================== */
+
+@keyframes dacFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dac-hero-animate {
+  animation: dacFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.dac-hero-animate-delay-1 {
+  animation: dacFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.dac-hero-animate-delay-2 {
+  animation: dacFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+
+.dac-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dac-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dac-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 2rem;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.dac-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 107, 0, 0.45);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35), 0 0 20px rgba(255, 107, 0, 0.08);
+}
+
+.dac-step-card {
+  padding: 1.5rem 2rem;
+}
+
+.dac-faq-card {
+  padding: 1.25rem 1.5rem;
+  cursor: pointer;
+}
+
+.dac-faq-answer {
+  overflow: hidden;
+  animation: dacFadeUp 0.3s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dac-hero-animate,
+  .dac-hero-animate-delay-1,
+  .dac-hero-animate-delay-2,
+  .dac-reveal,
+  .dac-card,
+  .dac-faq-answer {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

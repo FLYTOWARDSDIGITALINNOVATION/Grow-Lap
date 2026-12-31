@@ -179,6 +179,57 @@ app.delete('/api/blogs/:id', async (req, res) => {
   }
 });
 
+// Lead / Enquiry Schema & Model
+const leadSchema = new mongoose.Schema({
+  name: { type: String, default: '' },
+  email: { type: String, default: '' },
+  phone: { type: String, default: '' },
+  industry: { type: String, default: '' },
+  services: { type: String, default: '' },
+  challenges: { type: String, default: '' },
+  preferredDate: { type: String, default: '' },
+  preferredTime: { type: String, default: '' },
+}, { timestamps: true });
+
+const Lead = mongoose.model('Lead', leadSchema);
+
+// GET all leads
+app.get('/api/leads', async (req, res) => {
+  try {
+    const leads = await Lead.find().sort({ createdAt: -1 });
+    res.json(leads);
+  } catch (error) {
+    console.error('Error fetching leads:', error);
+    res.status(500).json({ error: 'Failed to fetch leads from database.' });
+  }
+});
+
+// POST create a new lead
+app.post('/api/leads', async (req, res) => {
+  try {
+    const newLead = new Lead(req.body);
+    const savedLead = await newLead.save();
+    res.status(201).json(savedLead);
+  } catch (error) {
+    console.error('Error saving lead:', error);
+    res.status(500).json({ error: 'Failed to save lead to database.' });
+  }
+});
+
+// DELETE a lead
+app.delete('/api/leads/:id', async (req, res) => {
+  try {
+    const deleted = await Lead.findByIdAndDelete(req.params.id);
+    if (!deleted) {
+      return res.status(404).json({ error: 'Lead not found.' });
+    }
+    res.json({ message: 'Lead deleted successfully.', id: req.params.id });
+  } catch (error) {
+    console.error('Error deleting lead:', error);
+    res.status(500).json({ error: 'Failed to delete lead from database.' });
+  }
+});
+
 // Start Server
 app.listen(PORT, () => {
   console.log(`Express MongoDB Server is running on port ${PORT}`);

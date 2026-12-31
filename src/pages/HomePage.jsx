@@ -9,6 +9,7 @@ import {
   FaBuilding, FaHome, FaIndustry, FaCar, FaGem, FaGraduationCap
 } from 'react-icons/fa';
 import SEO from '../components/SEO';
+import { addLead } from '../utils/leadStorage';
 import { servicesData } from '../data/servicesData';
 import './HomePage.css';
 
@@ -928,6 +929,17 @@ const LetsTalkSection = () => {
       challengesCombined.push(`Other: ${formData.challengeOther}`);
     }
     submissionData.append('Business Challenges', challengesCombined.join(', '));
+
+    addLead({
+      name: formData.name,
+      industry: formData.industry === 'Others' && formData.industryOther ? `Others: ${formData.industryOther}` : formData.industry,
+      services: servicesCombined.join(', '),
+      challenges: challengesCombined.join(', '),
+      email: formData.email,
+      phone: formData.phone,
+      preferredDate: formData.preferredDate || '',
+      preferredTime: formData.preferredTime || '',
+    });
     submissionData.append('Email Address', formData.email);
     submissionData.append('Phone Number', formData.phone);
     if (formData.preferredDate) {

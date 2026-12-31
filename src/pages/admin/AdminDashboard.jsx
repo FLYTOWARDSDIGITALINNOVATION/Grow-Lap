@@ -1,8 +1,9 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { FaSignOutAlt, FaNewspaper, FaPencilAlt, FaList, FaBold, FaItalic, FaListUl, FaListOl, FaQuoteRight, FaCode, FaLink, FaImage, FaUpload, FaTrash, FaEdit } from 'react-icons/fa';
+import { FaSignOutAlt, FaNewspaper, FaPencilAlt, FaList, FaBold, FaItalic, FaListUl, FaListOl, FaQuoteRight, FaCode, FaLink, FaImage, FaUpload, FaTrash, FaEdit, FaEnvelope } from 'react-icons/fa';
 import './AdminDashboard.css';
 import { addBlog, getBlogs, getBlogsAsync, deleteBlog, updateBlog } from '../../utils/blogStorage';
+import { getLeads, getLeadsAsync, deleteLead } from '../../utils/leadStorage';
 import ImageCropperModal from './ImageCropperModal';
 
 const AdminDashboard = () => {
@@ -25,6 +26,7 @@ const AdminDashboard = () => {
   
   // Manage Posts State
   const [blogsList, setBlogsList] = useState([]);
+  const [leadsList, setLeadsList] = useState([]);
 
   // Custom Modal State
   const [modal, setModal] = useState({
@@ -52,6 +54,7 @@ const AdminDashboard = () => {
       setBlogsList(data);
     };
     fetchBlogs();
+    getLeadsAsync().then(setLeadsList);
   }, [navigate]);
 
   // Sync editor content safely to prevent cursor jumping
@@ -214,41 +217,60 @@ const AdminDashboard = () => {
   };
 
   return (
-    <div className="admin-dashboard-wrapper">
+    <div className="admin-dashboard-wrapper admin-with-sidebar">
+      <aside className="admin-sidebar">
+        <div className="admin-sidebar-header">
+          <span className="studio-badge">ADMIN PANEL</span>
+          <h2 className="admin-sidebar-title">
+            Grow Lap <span className="text-accent">Studio</span>
+          </h2>
+        </div>
+
+        <nav className="admin-sidebar-nav">
+          <button
+            className={`admin-sidebar-btn ${activeTab === 'create' ? 'active' : ''}`}
+            onClick={() => setActiveTab('create')}
+          >
+            <FaPencilAlt /> Create Post
+          </button>
+          <button
+            className={`admin-sidebar-btn ${activeTab === 'manage' ? 'active' : ''}`}
+            onClick={() => setActiveTab('manage')}
+          >
+            <FaList /> Manage Posts
+          </button>
+          <button
+            className={`admin-sidebar-btn ${activeTab === 'enquiries' ? 'active' : ''}`}
+            onClick={() => {
+              getLeadsAsync().then(setLeadsList);
+              setActiveTab('enquiries');
+            }}
+          >
+            <FaEnvelope /> Enquiries ({leadsList.length})
+          </button>
+        </nav>
+
+        <div className="admin-sidebar-footer">
+          <button onClick={handleLogout} className="admin-logout-btn admin-sidebar-logout">
+            <FaSignOutAlt /> Logout
+          </button>
+        </div>
+      </aside>
+
       <div className="admin-main-content">
         {/* Topbar / Header */}
         <div className="admin-topbar">
           <div className="admin-greeting">
             <h1>Welcome back, <span className="text-accent">Admin!</span></h1>
           </div>
-          <button onClick={handleLogout} className="admin-logout-btn">
-            <FaSignOutAlt /> Logout
-          </button>
         </div>
 
         {/* Studio Header */}
         <div className="studio-header">
-          <span className="studio-badge">ADMIN PANEL</span>
           <h1 className="studio-title">
             Grow Lap <span className="text-accent">Blog Studio</span>
           </h1>
           <p className="studio-subtitle">Design, publish, and manage your strategic articles in real-time.</p>
-        </div>
-
-        {/* Tabs */}
-        <div className="studio-tabs">
-          <button 
-            className={`studio-tab-btn ${activeTab === 'create' ? 'active' : ''}`}
-            onClick={() => setActiveTab('create')}
-          >
-            <FaPencilAlt /> Create Post
-          </button>
-          <button 
-            className={`studio-tab-btn ${activeTab === 'manage' ? 'active' : ''}`}
-            onClick={() => setActiveTab('manage')}
-          >
-            <FaList /> Manage Posts
-          </button>
         </div>
 
         {/* Editor Area */}
@@ -354,7 +376,7 @@ const AdminDashboard = () => {
               ></div>
             </div>
           </div>
-        ) : (
+        ) : activeTab === 'manage' ? (
           <div className="studio-manage-container">
             <h2>Manage Published Posts</h2>
             <div className="manage-list">
@@ -374,6 +396,58 @@ const AdminDashboard = () => {
                     </div>
                   </div>
                 ))
+              )}
+            </div>
+          </div>
+        ) : (
+          <div className="studio-manage-container">
+            <h2>Form Enquiries</h2>
+            <div className="manage-list">
+              {leadsList.length === 0 ? (
+                <p className="no-blogs-msg">No enquiries submitted yet.</p>
+              ) : (
+                leadsList.map(lead => {
+                  const leadId = lead._id || lead.id;
+                  return (
+                  <div key={leadId} className="manage-item" style={{ alignItems: 'flex-start' }}>
+                    <div className="manage-item-info" style={{ flex: 1 }}>
+                      <h3>{lead.name || 'Unnamed Lead'}</h3>
+                      <p style={{ margin: '0.25rem 0' }}>
+                        <strong>Email:</strong> {lead.email || '-'} | <strong>Phone:</strong> {lead.phone || '-'}
+                      </p>
+                      <p style={{ margin: '0.25rem 0' }}>
+                        <strong>Industry:</strong> {lead.industry || '-'}
+                      </p>
+                      <p style={{ margin: '0.25rem 0' }}>
+                        <strong>Services:</strong> {lead.services || '-'}
+                      </p>
+                      <p style={{ margin: '0.25rem 0' }}>
+                        <strong>Challenges:</strong> {lead.challenges || '-'}
+                      </p>
+                      {(lead.preferredDate || lead.preferredTime) && (
+                        <p style={{ margin: '0.25rem 0' }}>
+                          <strong>Preferred Call:</strong> {lead.preferredDate || '-'} {lead.preferredTime || ''}
+                        </p>
+                      )}
+                      <p style={{ margin: '0.25rem 0', opacity: 0.7, fontSize: '0.8rem' }}>
+                        Submitted: {lead.createdAt ? new Date(lead.createdAt).toLocaleString() : '-'}
+                      </p>
+                    </div>
+                    <div className="manage-item-actions">
+                      <button
+                        className="action-btn delete"
+                        onClick={async () => {
+                          const updated = await deleteLead(leadId);
+                          setLeadsList(updated);
+                        }}
+                        title="Delete"
+                      >
+                        <FaTrash />
+                      </button>
+                    </div>
+                  </div>
+                  );
+                })
               )}
             </div>
           </div>

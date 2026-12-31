@@ -6,7 +6,7 @@
 .hero-section {
   position: relative;
   overflow: hidden;
-  min-height: calc(100vh - 15px);
+  min-height: 100vh;
   height: auto;
   width: 100%;
   max-width: 100%;
@@ -18,6 +18,7 @@
 
 .hero-container {
   width: 100%;
+  max-width: 1340px;
   align-items: center;
   position: relative;
   z-index: 2;
