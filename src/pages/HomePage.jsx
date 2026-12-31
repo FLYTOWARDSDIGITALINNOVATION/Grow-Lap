@@ -40,10 +40,15 @@ const HeroSection = () => {
       </div>
       
       <div className="hero-video-bg-container">
-        <picture>
-          <source media="(max-width: 992px)" srcSet="/hero-bg-mobile.jpg" />
-          <img src="/hero-bg.webp" alt="Grow Lap Digital Marketing" className="hero-bg-img" />
-        </picture>
+        <video
+          src="/growlap_back_video.mp4"
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="hero-bg-img"
+          style={{ objectFit: 'contain', objectPosition: 'right center' }}
+        />
       </div>
     </section>
   );

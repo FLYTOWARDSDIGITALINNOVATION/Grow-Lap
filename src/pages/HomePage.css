@@ -242,20 +242,29 @@
     max-width: 80%;
     margin: 0 auto;
   }
+  .hero-section {
+    flex-direction: column-reverse !important;
+    padding-top: 72px !important;
+    min-height: auto !important;
+    background-color: var(--bg-dark) !important;
+  }
   .hero-video-bg-container {
-    min-height: 100% !important;
-    height: 100% !important;
-    background: #060608 url('/hero-bg-mobile.jpg') no-repeat center top / cover !important;
+    position: relative !important;
+    min-height: 0 !important;
+    height: auto !important;
+    background: var(--bg-dark) !important;
   }
   .hero-bg-img {
     display: block !important;
-    position: absolute;
-    top: 72px;
+    position: relative !important;
+    top: 0 !important;
     left: 0;
     width: 100%;
-    height: calc(100% - 72px);
-    object-fit: cover;
-    object-position: center top;
+    height: 280px !important;
+    object-fit: cover !important;
+    object-position: 100% center !important;
+    transform: scale(1.2) translate(-8%, -16px) !important;
+    mix-blend-mode: lighten;
   }
 }
 

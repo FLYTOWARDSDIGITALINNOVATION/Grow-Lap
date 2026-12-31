@@ -250,6 +250,101 @@ const DigitalAdvertisingCompanyPage = () => {
         keywords="Digital Advertising Company"
         url="/digital-advertising-company"
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Organization',
+                '@id': 'https://www.growlap.com/#organization',
+                name: 'Grow Lap',
+                url: 'https://www.growlap.com/',
+              },
+              {
+                '@type': 'WebSite',
+                '@id': 'https://www.growlap.com/#website',
+                url: 'https://www.growlap.com/',
+                name: 'Grow Lap',
+                publisher: { '@id': 'https://www.growlap.com/#organization' },
+              },
+              {
+                '@type': 'WebPage',
+                '@id': 'https://www.growlap.com/digital-advertising-company#webpage',
+                url: 'https://www.growlap.com/digital-advertising-company',
+                name: 'Digital Advertising Company | Grow Lap',
+                description:
+                  'Grow Lap helps businesses reach more customers through digital advertising, SEO, social media marketing and creative services. Talk to our team today.',
+                isPartOf: { '@id': 'https://www.growlap.com/#website' },
+                about: { '@id': 'https://www.growlap.com/digital-advertising-company#service' },
+              },
+              {
+                '@type': 'Service',
+                '@id': 'https://www.growlap.com/digital-advertising-company#service',
+                name: 'Digital Advertising Services',
+                serviceType: 'Digital Advertising',
+                url: 'https://www.growlap.com/digital-advertising-company',
+                provider: { '@id': 'https://www.growlap.com/#organization' },
+              },
+              {
+                '@type': 'FAQPage',
+                '@id': 'https://www.growlap.com/digital-advertising-company#faq',
+                mainEntity: [
+                  {
+                    '@type': 'Question',
+                    name: 'What is a digital advertising company?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'A digital advertising company helps you advertise your business on the internet. For example, it can run ads on Google, Facebook and Instagram to show your products or services to potential customers.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'Why should I advertise my business online?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Think about how many people use Google and social media every day. Advertising on these platforms gives your business a chance to reach people who may need what you sell or offer.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What work can Grow Lap handle for my business?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'We handle online marketing, advertising and creative work. This includes SEO, social media, Google Ads, Meta Ads, email marketing, video editing, graphic design, photography and videography.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'Do I need to provide the content and images for Facebook and Instagram ads?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'You can share your product details, business information and any photos or videos you already have. If you need new visuals, we can also discuss photo shoots, video shoots and editing.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the starting price for your services?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'The price depends on the work you need. Managing social media, running ads and creating videos are different tasks, so the cost can vary. Contact us and tell us what you are looking for. We can discuss the price with you.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'How soon will I get enquiries from my ads?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'It is difficult to give an exact time. It depends on what you are advertising, your budget and the people you want to reach. We monitor the campaign and make changes when needed, but enquiries cannot be guaranteed.',
+                    },
+                  },
+                ],
+              },
+            ],
+          }),
+        }}
+      />
 
       {/* Section 1: Hero / Intro */}
       <section className="section-padding" style={{ paddingTop: '130px', paddingBottom: '5rem' }}>
